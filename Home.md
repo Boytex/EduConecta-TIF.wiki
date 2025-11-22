@@ -1,4 +1,4 @@
-Informe sobre las carpetas src/model, src/DAO y /data
+A)Informe sobre las carpetas src/model, src/DAO y /data
 
 El proyecto está desarrollado en Java con Maven y organiza su estructura siguiendo el patrón DAO (Data Access Object), lo que permite separar responsabilidades y mantener el código ordenado.
 
@@ -56,3 +56,43 @@ model → define los datos
 DAO → maneja la lectura/escritura
 
 data → almacena físicamente la info
+
+
+
+
+
+
+
+
+B)Integrantes
+
+Ezequiel Pierola Tapia
+
+Elías Salazar
+
+Santiago Gutiérres Mamani
+
+
+
+
+
+
+C) Problemática social y solución tecnológica (EduConecta)
+
+La problemática abordada es la dificultad de los estudiantes para organizarse, acceder a recursos educativos confiables y recibir apoyo académico.
+
+EduConecta propone:
+
+Materiales educativos (PDF, videos, textos)
+
+Foros de consulta
+
+Calendario inteligente con recordatorios
+
+Tutorías asistidas por IA
+
+Funciona en web y móvil
+
+Permite acceso sin conexión
+
+Objetivo: mejorar el acompañamiento educativo, fomentar el aprendizaje y reducir la desigualdad.
